@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# 模型文件
+*.bin
+*.h5
+*.pth
+*.ckpt
+*.safetensors
+
+# 数据文件
+*.csv
+data/
+datasets/
+
+# IDE
+.idea/
+.vscode/

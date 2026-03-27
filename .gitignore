@@ -1,0 +1,107 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Python
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+*.cover
+*.py,cover
+.hypothesis/
+*.mo
+*.pot
+
+# Chroma vector stores
+backend/vector_stores/
+*.sqlite3
+*.db
+
+# Large files
+*.pdf
+*.mp3
+*.mp4
+*.wav
+*.avi
+*.mov
+*.zip
+*.tar.gz
+*.rar
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+.coverage.*
+
+# Test outputs
+results/
+test_data/*.pdf
+test_data/*.png
+!test_data/.gitkeep
+
+# Model weights
+pix2tex_weights/
+*.pth
+*.pt
+*.ckpt
+
+# Claude config/cache
+.claude/

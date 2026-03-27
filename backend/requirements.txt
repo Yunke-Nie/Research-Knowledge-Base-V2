@@ -1,0 +1,50 @@
+# LangChain 核心包（让 pip 自动解决版本依赖）
+langchain>=0.3
+langchain-openai>=0.3
+langchain_community>=0.3
+langchain-text-splitters>=0.3
+
+# FastAPI 和其他依赖
+python-dotenv==1.1.1
+fastapi==0.117.1
+uvicorn==0.37.0
+loguru==0.7.3
+pydantic_settings==2.11.0
+
+# PDF 处理
+Pillow==11.3.0
+PyMuPDF==1.23.0  # 支持 find_tables() 且与 PaddleOCR 更兼容
+pdfplumber>=0.11.0
+
+# 文档加载
+langchain-unstructured==0.1.6
+unstructured==0.18.15
+matplotlib==3.8.0
+
+# 音频处理
+pydub>=0.25.1
+moviepy>=2.0.0
+
+# 向量数据库（升级到兼容 LangChain 0.3 的版本）
+chromadb==0.4.22
+langchain-chroma>=0.1.4
+
+# ========== 多模态处理依赖 ==========
+
+# OCR引擎
+paddleocr==2.7.0.3
+paddlepaddle
+
+# ML公式检测（Pix2Text）
+pix2text>=1.0.0
+cnstd>=1.2.3
+cnocr>=2.2.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# HTML转Markdown
+html2text
+
+# HTML解析（用于表格提取）
+beautifulsoup4
+lxml

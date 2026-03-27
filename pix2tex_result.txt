@@ -1,0 +1,2 @@
+图片路径: /root/why/langchain/OCR_RAG/eroor/419b2430-a55d-4217-86f0-79b862da777c.png
+LaTeX 公式: v={\frac{60\times\pi\times D\times n}{1\ 000}}\qquad\qquad\qquad\cdots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\quad,\quad
